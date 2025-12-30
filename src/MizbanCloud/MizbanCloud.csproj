@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+
+    <PackageId>MizbanCloud</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>MizbanCloud</Authors>
+    <Company>MizbanCloud</Company>
+    <Description>Official C# SDK for MizbanCloud CDN and Cloud APIs</Description>
+    <PackageTags>mizbancloud;cdn;cloud;api;sdk</PackageTags>
+    <RepositoryUrl>https://github.com/mizbancloud/Csharp-SDK</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>
